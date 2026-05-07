@@ -1,0 +1,31 @@
+[project]
+name = "latent-interaction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "fast-plaid",
+    "ir-datasets>=0.5.11",
+    "matplotlib>=3.10",
+    "pylate>=1.5.0",
+    "sentence-transformers>=5.1.1",
+    "torch",
+    "transformers<5",
+]
+
+[project.optional-dependencies]
+dpr = [
+    "faiss-cpu>=1.8.0",
+    "ir-datasets>=0.5.9",
+    "numpy>=1.26",
+    "torch>=2.2",
+    "tqdm>=4.66",
+    "transformers>=4.40",
+]
+colbert = [
+    "ir-datasets>=0.5.9",
+    "numpy>=1.26",
+    "tqdm>=4.66",
+]
